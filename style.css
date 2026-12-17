@@ -1,0 +1,90 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("images/wer.png") center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  display: flex;
+  justify-content: flex-end;
+  background-color:#333;
+  padding: 15px 30px;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.navbar ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+  transition: all 0.3s ease;
+}
+
+.navbar ul li a:hover {
+  color: aqua;
+  transform: scale(1.1);
+}
+
+.stella {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.stella h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.stella p {
+  max-width: 600px;
+  margin-bottom: 15px;
+  line-height: 1.6;
+  font-size: 18px;
+}
+.cta {
+  background: aqua;
+  color:#000;
+  border: none;
+  padding: 12px 25px;
+  font-size: 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.cta:hover {
+  background: #fff;
+  color: #000;
+  transform: scale(1.05);
+  text-decoration: underline;
+}
+footer {
+  text-align: center;
+  background: #333;
+  color: white;
+  padding: 15px;
+  font-size: 14px;
+  padding-bottom: 50px;
+}
